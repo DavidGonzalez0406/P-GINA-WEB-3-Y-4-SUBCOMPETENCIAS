@@ -1,0 +1,216 @@
+/* =========================================
+   ESTILOS ESPECÍFICOS PARA UNIDAD 3 
+   Color principal: #2A9D8F (Teal)
+========================================= */
+
+/* Reutilizamos el estilo de cajitas de información */
+.caja-subtema {
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Alineación de texto e imagen lado a lado */
+.fila-info {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+/* Invierte el orden para que se vea dinámico (texto derecha, imagen izquierda) */
+.fila-info.reverse {
+    flex-direction: row-reverse;
+}
+
+.texto-info {
+    flex: 1; /* Toma la mitad del espacio */
+}
+
+.imagen-info {
+    flex: 1; /* Toma la otra mitad */
+    text-align: center;
+}
+
+.imagen-info img {
+    max-width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.pie-de-foto {
+    font-size: 0.85em;
+    color: #666;
+    margin-top: 10px;
+    font-style: italic;
+}
+
+/* Subtítulos con el color de la Unidad 3 */
+.subtitulo-seccion-u3 {
+    border-left: 8px solid #2A9D8F; /* Borde verde azulado */
+    padding-left: 15px;
+    color: #1f7a6f; /* Un tono ligeramente más oscuro para el texto */
+    margin: 50px 0 20px 0;
+}
+
+/* --- ESTILO FINAL DEL BOTÓN IR ARRIBA --- */
+#btnArriba {
+    display: none; /* El JS lo mostrará al hacer scroll */
+    position: fixed !important;
+    bottom: 30px !important;
+    right: 30px !important;
+    width: 60px !important;
+    height: 60px !important;
+    background-color: #2A9D8F !important; /* Color de la U3 */
+    color: white !important;
+    border: none !important;
+    border-radius: 50% !important; /* Lo hace circular */
+    font-size: 30px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    z-index: 10000 !important; /* Para que siempre esté por encima de todo */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3) !important;
+    transition: all 0.3s ease !important;
+    line-height: 1 !important;
+    padding: 0 !important;
+}
+
+#btnArriba:hover {
+    background-color: #1e746a !important; /* Tono más oscuro al pasar el cursor */
+    transform: scale(1.1);
+}
+
+/* --- ESTILOS PARA EL APARTADO DE REFERENCIAS --- */
+.seccion-referencias {
+    margin-top: 50px;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 15px;
+    border: 1px dashed #ccc;
+}
+
+.lista-referencias {
+    list-style: none;
+    padding: 0;
+}
+
+.lista-referencias li {
+    margin-bottom: 15px;
+    padding-left: 20px;
+    position: relative;
+    font-size: 0.95em;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* El puntito o indicador de la referencia adaptado a la U3 */
+.lista-referencias li::before {
+    content: "•";
+    color: #2A9D8F; /* Color de la Unidad 3 */
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.referencia-autor {
+    font-weight: bold;
+    color: #333;
+}
+
+.referencia-titulo {
+    font-style: italic;
+}
+
+/* --- NUEVAS ESTRUCTURAS CREATIVAS PARA EVITAR AMONTONAMIENTO --- */
+
+/* Cuadrícula de 3 columnas para conceptos */
+.grid-conceptos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.tarjeta-concepto {
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    border-top: 4px solid #aaa; /* Se sobrescribirá en el HTML */
+    transition: transform 0.3s;
+}
+
+.tarjeta-concepto:hover {
+    transform: translateY(-5px);
+}
+
+.tarjeta-concepto h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.1em;
+}
+
+.tarjeta-concepto p {
+    font-size: 0.9em;
+    margin: 0;
+}
+
+/* Caja de Dato Destacado */
+.dato-destacado {
+    background-color: #e9ecef;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin: 20px 0;
+    font-style: italic;
+    text-align: center;
+    border: 1px dashed #adb5bd;
+}
+
+/* Cajas de Comparativa (Lado a Lado) - CORREGIDO PARA MEJOR LECTURA */
+.comparativa {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.caja-vs {
+    flex: 1;
+    padding: 25px;
+    background-color: white; /* Fondo limpio para que se lea bien */
+    border-radius: 15px;
+    color: #333; /* Texto oscuro normal */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    border-top: 6px solid #ccc; /* Se sobrescribe con los colores abajo */
+    border-bottom: 1px solid #eee;
+    border-left: 1px solid #eee;
+    border-right: 1px solid #eee;
+}
+
+.caja-vs h4 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+/* En lugar de fondos enteros, usamos bordes superiores de color */
+.borde-rojo { border-top-color: #E63946; }
+.borde-azul { border-top-color: #1D3557; }
+.borde-verde { border-top-color: #2A9D8F; }
+
+/* Cuadrícula pequeña para partidos políticos */
+.grid-partidos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.tarjeta-partido {
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    background: white;
+}
+.tarjeta-partido h4 { margin: 0 0 10px 0; }
